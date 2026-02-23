@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# XAMPP / Local server
+*.log
+/logs/
+
+# Environment variables
+.env
+.env.local
+
+# Dependencies (if a build tool is ever added)
+node_modules/
+vendor/
+
+# Build output (for future use)
+dist/
+build/
